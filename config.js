@@ -23,7 +23,7 @@ const more = String.fromCharCode(8206)
 const readMore = more.repeat(4001)
 
 /*============= MAIN INFO =============*/
-global.usePairingCode = true   // true = pairing code, false = QR
+global.usePairingCode = false   // true = pairing code, false = QR
 global.pairingNumber = '62xxx' // isi buat pairing code 
 global.pairingCode = '12345678'   // opsional, 8 karakter
 global.owner = [
